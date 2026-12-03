@@ -1,0 +1,21 @@
+# Environments
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Secrets : ne doivent jamais entrer dans l'image
+.env*
+
+# Données locales créées par l'app
+*.db
+*.db-shm
+*.db-wal
+faiss_db/
+
+# Inutile dans l'image
+.git
+.github
+__pycache__/
