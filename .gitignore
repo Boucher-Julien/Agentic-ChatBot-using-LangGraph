@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Spécifique à ce projet ---
+# Secrets : toutes les variantes de .env, sauf le modèle sans valeurs
+.env*
+!.env.example
+
+# Données créées par l'app au lancement (conversations, documents indexés)
+*.db
+*.db-shm
+*.db-wal
+faiss_db/
