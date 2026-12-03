@@ -431,8 +431,13 @@ for message in st.session_state["message_history"]:
     # Create either a user chat bubble or assistant chat bubble
     with st.chat_message(message["role"]):
 
-        # Display the message content
-        st.text(message["content"])
+        # Display the message content.
+        # AI answers are written in markdown: st.markdown formats them
+        # (st.text would show the raw ## and ** symbols).
+        if message["role"] == "assistant":
+            st.markdown(message["content"])
+        else:
+            st.text(message["content"])
 
 
 # ========================= HITL approval interface =========================
